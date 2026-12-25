@@ -1,7 +1,5 @@
+import { createRoot } from "react-dom/client";
+import Portfolio from "./components/Portfolio";
+import "./globals.css";
 
-  import { createRoot } from "react-dom/client";
-  import App from "./App.tsx";
-  import "./index.css";
-
-  createRoot(document.getElementById("root")!).render(<App />);
-  
+createRoot(document.getElementById("root")!).render(<Portfolio />);

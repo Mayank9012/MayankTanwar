@@ -4,6 +4,9 @@
   # Directory that contains the deploy-ready HTML files and assets
   publish = "build"
 
+[build.environment]
+  NODE_VERSION = "22"
+
 [functions]
   # Directory where serverless functions are located
   directory = "netlify/functions"
@@ -19,7 +22,7 @@
     X-XSS-Protection = "1; mode=block"
     X-Content-Type-Options = "nosniff"
     Referrer-Policy = "strict-origin-when-cross-origin"
-    
+
 [[headers]]
   # API routes headers
   for = "/.netlify/functions/*"
@@ -37,7 +40,3 @@
   from = "/*"
   to = "/index.html"
   status = 200
-
-# Form processing for contact form (backup method)
-[[plugins]]
-  package = "@netlify/plugin-functions-install-core"
